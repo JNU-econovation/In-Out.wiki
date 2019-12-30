@@ -73,6 +73,7 @@ header에 박는데 Auth-token으로 박을 거임.
 
 ### 출입 신청
 > [POST] /api/enrollment/process
+
 > [PUT] /api/enrollment/process
 
 **Parameter**
