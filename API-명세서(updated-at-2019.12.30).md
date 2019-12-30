@@ -62,7 +62,7 @@ header에 박는데 Auth-token으로 박을 거임.
 
 
 ### 출입 신청 정보
-> [GET] /api/admin/registers?date=
+> [GET] /api/admin/enrollments?date=
 
 **Parameter**
 
@@ -72,8 +72,8 @@ header에 박는데 Auth-token으로 박을 거임.
 
 
 ### 출입 신청
-> [POST] /api/register/process
-> [PUT] /api/register/process
+> [POST] /api/enrollment/process
+> [PUT] /api/enrollment/process
 
 **Parameter**
 
@@ -85,7 +85,7 @@ header에 박는데 Auth-token으로 박을 거임.
 
 ### 출입 신청(이미 한 경우)
 
-> [GET] /api/register/processed
+> [GET] /api/enrollment/processed
 
 **Return**
 
